@@ -8,7 +8,7 @@ import {
   Store,
 } from 'lucide-react';
 import { Language, AdminSettings } from '../types';
-import { walmartBrandLogo, walmartAboutHq, walmartVipRetail, walmartDeliveryFleet } from '../assets/images';
+import { walmartBrandLogo, walmartAboutHq, walmartVipRetail, walmartDeliveryFleet } from '../images';
 
 interface AboutModalProps {
   isOpen: boolean;

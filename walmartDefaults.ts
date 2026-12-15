@@ -17,7 +17,7 @@ import {
   walmartVip8Superstore,
   walmartVip9FreightWing,
   walmartVip10Flagship,
-} from './assets/images';
+} from './images';
 
 export const ADMIN_PHONE = '0798751222';
 

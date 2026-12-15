@@ -13,7 +13,7 @@ import {
   walmartVip8Superstore,
   walmartVip9FreightWing,
   walmartVip10Flagship,
-} from '../assets/images';
+} from '../images';
 import { MemberTopBar } from './MemberTopBar';
 import { TabType } from './Navigation';
 

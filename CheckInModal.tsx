@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ChevronLeft, CheckCircle2, CalendarCheck } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { UserAccount, Language } from '../types';
-import { walmartCheckinBay } from '../assets/images';
+import { walmartCheckinBay } from '../images';
 
 interface CheckInModalProps {
   isOpen: boolean;

@@ -22,7 +22,7 @@ import {
   walmartVip10Flagship,
   walmartTasksHub,
   walmartTeamFleet,
-} from '../assets/images';
+} from '../images';
 import { MemberTopBar } from './MemberTopBar';
 import { TabType } from './Navigation';
 

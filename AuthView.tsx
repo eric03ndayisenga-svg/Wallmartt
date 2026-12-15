@@ -16,7 +16,7 @@ import {
   WithdrawRequest,
   TeamMemberSummary,
 } from '../types';
-import { walmartAuthBackdrop, walmartRegisterSlides } from '../assets/images';
+import { walmartAuthBackdrop, walmartRegisterSlides } from '../images';
 import { ADMIN_USER } from '../walmartDefaults';
 import {
   SavedAccountRecord,
@@ -24,7 +24,7 @@ import {
   saveAccountCredential,
   purgeSavedAccountsOlderThan,
   normalizeRwandaPhone,
-} from '../utils/savedAccounts';
+} from '../savedAccounts';
 
 function isJsonResponse(res: Response): boolean {
   const ct = (res.headers.get('content-type') || '').toLowerCase();

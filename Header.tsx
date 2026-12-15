@@ -1,7 +1,7 @@
 import React from 'react';
 import { Headphones, Bell, Shield } from 'lucide-react';
 import { UserAccount, Language } from '../types';
-import { walmartBrandLogo } from '../assets/images';
+import { walmartBrandLogo } from '../images';
 
 interface HeaderProps {
   user: UserAccount;

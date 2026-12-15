@@ -9,7 +9,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { Language } from '../types';
-import { walmartRedemptionCard } from '../assets/images';
+import { walmartRedemptionCard } from '../images';
 
 interface RedemptionCodeModalProps {
   isOpen: boolean;

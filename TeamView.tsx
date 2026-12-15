@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { ChevronRight, Check, Users } from 'lucide-react';
 import { UserAccount, TeamMemberSummary, Language } from '../types';
-import { buildInviteUrl } from '../utils/inviteLink';
+import { buildInviteUrl } from '../inviteLink';
 import { MemberTopBar } from './MemberTopBar';
 import { TabType } from './Navigation';
-import { walmartTeamFleet } from '../assets/images';
+import { walmartTeamFleet } from '../images';
 
 interface TeamViewProps {
   user: UserAccount;
