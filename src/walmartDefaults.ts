@@ -1,0 +1,277 @@
+import {
+  VIPProduct,
+  RechargeRequest,
+  WithdrawRequest,
+  AdminSettings,
+  RedemptionCode,
+  UserAccount,
+} from './types';
+import {
+  walmartVipRetail,
+  walmartDeliveryFleet,
+  walmartVip3CartHub,
+  walmartVip4LockerWall,
+  walmartVip5ConveyorSort,
+  walmartVip6ColdChain,
+  walmartVip7RoboticGrid,
+  walmartVip8Superstore,
+  walmartVip9FreightWing,
+  walmartVip10Flagship,
+} from './images';
+
+export const ADMIN_PHONE = '0798751222';
+
+export const ADMIN_USER: UserAccount = {
+  id: 'admin-0798751222',
+  phone: '0798751222',
+  balance: 0,
+  totalIncome: 0,
+  totalWithdrawn: 0,
+  totalRecharged: 0,
+  vipLevel: 0,
+  referralCode: 'WALMART751222',
+  teamCountLevel1: 0,
+  teamCountLevel2: 0,
+  teamCountLevel3: 0,
+  teamCommission: 0,
+  teamCommissionLevel1: 0,
+  teamCommissionLevel2: 0,
+  teamCommissionLevel3: 0,
+  freeSpins: 0,
+  checkInCount: 0,
+  checkInBonusTotal: 0,
+  hasClaimedWelcomeBonus: true,
+  isAdmin: true,
+  createdAt: '2026-01-10',
+  redeemedCodes: [],
+};
+
+export const DEFAULT_ADMIN_SETTINGS: AdminSettings = {
+  mtnNumber: '0793002388',
+  airtelNumber: '0793002388',
+  mtnName: 'Walmart Retail (MTN MoMo Official)',
+  airtelName: 'Walmart Retail (Airtel Money Official)',
+  minDeposit: 1000,
+  minWithdrawal: 1000,
+  withdrawalFeePercent: 4,
+  broadcastMessage:
+    'Welcome to Walmart · Smart Supercenters & Fulfillment Logistics · Welcome Bonus RWF 1,750 + 2 Spins · VIP 1 (RWF 3,500 -> +500 RWF/day · 365 days) · 24/7 Withdrawals (4% fee) via MTN MoMo & Airtel Money',
+  supportPhone: '',
+  telegramGroup: 'https://t.me/walmart_group_chat',
+  telegramSupport: 'https://t.me/Walmart_support',
+  telegramChannel: 'https://t.me/walmart_channel',
+  whatsappSupport: 'https://t.me/Walmart_support',
+  paymentGatewayMode: 'manual',
+  intouchUsername: '',
+  intouchAccountNo: '0793002388',
+  intouchPartnerPasswordSet: false,
+  intouchCallbackUrl: '',
+  paypackClientId: '',
+  paypackClientSecretSet: false,
+  paypackWebhookSecretSet: false,
+  autoApproveIntouchDeposits: true,
+  autoDisburseIntouchWithdrawals: false,
+  autoDailyProfitEnabled: true,
+  autoPollPendingSeconds: 20,
+};
+
+export const INITIAL_VIP_PRODUCTS: VIPProduct[] = [
+  {
+    id: 'vip-1',
+    vipLevel: 1,
+    nameRw: 'Walmart Gourmet Burger & Deli',
+    nameEn: 'Walmart Gourmet Burger & Deli',
+    price: 3500,
+    dailyIncome: 500,
+    cycleDays: 365,
+    totalIncome: 182500,
+    tasksPerDay: 1,
+    popular: true,
+    image: walmartVipRetail,
+    descriptionRw:
+      'Umugabane mu bucuruzi bwa burger ziryoshye, amafiriti n’ibyo kurya byihuse bya Walmart byinjiza +500 RWF buri munsi mu minsi 365.',
+    descriptionEn:
+      'Starter Walmart gourmet burger & hot deli counter delivering +500 RWF automated daily income for 365 days.',
+  },
+  {
+    id: 'vip-2',
+    vipLevel: 2,
+    nameRw: 'Walmart Chilled Drinks & Juice Bar',
+    nameEn: 'Walmart Chilled Drinks & Juice Bar',
+    price: 6000,
+    dailyIncome: 1200,
+    cycleDays: 365,
+    totalIncome: 438000,
+    tasksPerDay: 1,
+    popular: true,
+    image: walmartDeliveryFleet,
+    descriptionRw:
+      'Ubucuruzi bw’ibinyobwa bikonje, imitobe y’imbuto, fanta n’ikawa ikonje bya Walmart byinjiza +1,200 RWF buri munsi mu minsi 365.',
+    descriptionEn:
+      'High-demand Walmart chilled juices, sparkling sodas, and iced beverages bar delivering RWF 1,200 daily returns across 365 days.',
+  },
+  {
+    id: 'vip-3',
+    vipLevel: 3,
+    nameRw: 'Walmart Fresh Food & Bakery Market',
+    nameEn: 'Walmart Fresh Food & Bakery Market',
+    price: 12500,
+    dailyIncome: 3300,
+    cycleDays: 365,
+    totalIncome: 1204500,
+    tasksPerDay: 1,
+    popular: true,
+    image: walmartVip3CartHub,
+    descriptionRw:
+      'Isoko ry’ibiribwa bishya, imbuto, imboga n’imigati myiza ya Walmart byinjiza RWF 3,300 buri munsi mu minsi 365.',
+    descriptionEn:
+      'High-turnover Walmart fresh produce, organic groceries & artisan bakery showcase generating RWF 3,300 daily returns over 365 days.',
+  },
+  {
+    id: 'vip-4',
+    vipLevel: 4,
+    nameRw: 'Walmart Cars & Electric Delivery Fleet',
+    nameEn: 'Walmart Cars & Electric Delivery Fleet',
+    price: 25000,
+    dailyIncome: 5500,
+    cycleDays: 365,
+    totalIncome: 2007500,
+    tasksPerDay: 1,
+    popular: true,
+    image: walmartVip4LockerWall,
+    descriptionRw:
+      'Imodoka nshya z’ubucuruzi n’izitwara ibicuruzwa bya Walmart zinjiza RWF 5,500 buri munsi mu minsi 365.',
+    descriptionEn:
+      'Modern Walmart electric SUV & commercial delivery van fleet serving express customer dispatches over 365 days.',
+  },
+  {
+    id: 'vip-5',
+    vipLevel: 5,
+    nameRw: 'Walmart Supercenter Electronics & Home',
+    nameEn: 'Walmart Supercenter Electronics & Home',
+    price: 45000,
+    dailyIncome: 10000,
+    cycleDays: 365,
+    totalIncome: 3650000,
+    tasksPerDay: 1,
+    popular: false,
+    image: walmartVip5ConveyorSort,
+    descriptionRw:
+      'Isoko rinini rya Walmart ricuruza ibikoresho byo mu rugo, tereviziyo, n’ibiribwa ryinjiza RWF 10,000 buri munsi mu minsi 365.',
+    descriptionEn:
+      'Full-aisle Walmart electronics, home appliances & retail department earning steady RWF 10,000 daily across 365 days.',
+  },
+  {
+    id: 'vip-6',
+    vipLevel: 6,
+    nameRw: 'Walmart Smart Express Retail Store',
+    nameEn: 'Walmart Smart Express Retail Store',
+    price: 95000,
+    dailyIncome: 21500,
+    cycleDays: 365,
+    totalIncome: 7847500,
+    tasksPerDay: 1,
+    popular: false,
+    image: walmartVip6ColdChain,
+    descriptionRw:
+      'Iduka ryihuse rya Walmart rifite uburyo bugezweho bwo kwishyura no gucuruza ryinjiza RWF 21,500 buri munsi mu minsi 365.',
+    descriptionEn:
+      'Smart automated Walmart express store counter delivering RWF 21,500 daily yield over 365 days.',
+  },
+  {
+    id: 'vip-7',
+    vipLevel: 7,
+    nameRw: 'Walmart TV, Tech & Home Appliances',
+    nameEn: 'Walmart TV, Tech & Home Appliances',
+    price: 600000,
+    dailyIncome: 150000,
+    cycleDays: 365,
+    totalIncome: 54750000,
+    tasksPerDay: 1,
+    popular: false,
+    image: walmartVip7RoboticGrid,
+    descriptionRw:
+      'Ubucuruzi bwa tereviziyo nini, mudasobwa, telefone n’ibikoresho bigezweho byo mu rugo bya Walmart byinjiza RWF 150,000 buri munsi mu minsi 365.',
+    descriptionEn:
+      'Walmart electronics showroom offering smart TVs, laptops, smartphones & kitchen appliances generating RWF 150,000 daily over 365 days.',
+  },
+  {
+    id: 'vip-8',
+    vipLevel: 8,
+    nameRw: 'Walmart Auto Showroom & SUV Center',
+    nameEn: 'Walmart Auto Showroom & SUV Center',
+    price: 1600000,
+    dailyIncome: 700000,
+    cycleDays: 365,
+    totalIncome: 255500000,
+    tasksPerDay: 1,
+    popular: false,
+    image: walmartVip8Superstore,
+    descriptionRw:
+      'Ikigo cy’imodoka nshya za SUV na pickup z’ubucuruzi za Walmart kinjiza RWF 700,000 buri munsi mu minsi 365.',
+    descriptionEn:
+      'Flagship Walmart automotive showroom & commercial SUV fleet center delivering RWF 700,000 daily returns over 365 days.',
+  },
+  {
+    id: 'vip-9',
+    vipLevel: 9,
+    nameRw: 'Walmart Deli Bakery, Pizza & Cafe',
+    nameEn: 'Walmart Deli Bakery, Pizza & Cafe',
+    price: 3000000,
+    dailyIncome: 1500000,
+    cycleDays: 365,
+    totalIncome: 547500000,
+    tasksPerDay: 1,
+    popular: false,
+    image: walmartVip9FreightWing,
+    descriptionRw:
+      'Iduka rya burger, pizza, imigati ishyushye, n’ikawa ikonje ya Walmart rinjiza RWF 1,500,000 buri munsi mu minsi 365.',
+    descriptionEn:
+      'Artisan Walmart deli bakery, gourmet pizza counter & iced cafe plaza generating RWF 1,500,000 daily across 365 days.',
+  },
+  {
+    id: 'vip-10',
+    vipLevel: 10,
+    nameRw: 'Walmart Flagship Green Superstore Plaza',
+    nameEn: 'Walmart Flagship Green Superstore Plaza',
+    price: 5000000,
+    dailyIncome: 2600000,
+    cycleDays: 365,
+    totalIncome: 949000000,
+    tasksPerDay: 1,
+    popular: false,
+    image: walmartVip10Flagship,
+    descriptionRw:
+      'Ikigo gikuru cy’ubucuruzi cya Walmart gihuriwemo ibiribwa, ibinyobwa, burger, imodoka n’ibikoresho mu minsi 365.',
+    descriptionEn:
+      'Flagship green-and-white Walmart Superstore Plaza uniting groceries, dining, electronics, and auto fleets 24/7 over 365 days.',
+  },
+];
+
+export const INITIAL_RECHARGES: RechargeRequest[] = [];
+export const INITIAL_WITHDRAWALS: WithdrawRequest[] = [];
+
+export const INITIAL_REDEMPTION_CODES: RedemptionCode[] = [
+  {
+    id: 'code-official-1',
+    code: 'WALMART-2026',
+    amount: 1750,
+    maxUses: 200,
+    usedCount: 0,
+    isActive: true,
+    descriptionRw: 'Official welcome bonus voucher issued directly by Walmart management.',
+    descriptionEn: 'Official welcome bonus voucher issued directly by Walmart management.',
+    createdAt: '2026-10-10',
+  },
+  {
+    id: 'code-official-2',
+    code: 'WALMART-PRO',
+    amount: 3500,
+    maxUses: 100,
+    usedCount: 0,
+    isActive: true,
+    descriptionRw: 'Official Walmart Retail & Fulfillment Logistics adoption voucher.',
+    descriptionEn: 'Official Walmart Retail & Fulfillment Logistics adoption voucher.',
+    createdAt: '2026-10-10',
+  },
+];
