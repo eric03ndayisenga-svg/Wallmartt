@@ -1,1 +1,1 @@
-export const images = ./walmartDefaults.ts; export default images;
+export const images = {}; export default images;
