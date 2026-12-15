@@ -23,21 +23,21 @@ import {
   INITIAL_REDEMPTION_CODES,
   ADMIN_USER,
 } from './walmartDefaults';
-import { Navigation, TabType } from './components/Navigation';
-import { HomeView } from './components/HomeView';
-import { AuthView } from './components/AuthView';
-import { extractInviteFromLocation } from './utils/inviteLink';
+import { Navigation, TabType } from './Navigation';
+import { HomeView } from './HomeView';
+import { AuthView } from './AuthView';
+import { extractInviteFromLocation } from './inviteLink';
 
 const loadProductsView = () =>
-  import('./components/ProductsView').then((m) => ({ default: m.ProductsView }));
+  import('./ProductsView').then((m) => ({ default: m.ProductsView }));
 const loadTasksView = () =>
-  import('./components/TasksView').then((m) => ({ default: m.TasksView }));
+  import('./TasksView').then((m) => ({ default: m.TasksView }));
 const loadBillingView = () =>
-  import('./components/BillingView').then((m) => ({ default: m.BillingView }));
+  import('./BillingView').then((m) => ({ default: m.BillingView }));
 const loadTeamView = () =>
-  import('./components/TeamView').then((m) => ({ default: m.TeamView }));
+  import('./TeamView').then((m) => ({ default: m.TeamView }));
 const loadProfileView = () =>
-  import('./components/ProfileView').then((m) => ({ default: m.ProfileView }));
+  import('./ProfileView').then((m) => ({ default: m.ProfileView }));
 
 const ProductsView = lazy(loadProductsView);
 const TasksView = lazy(loadTasksView);
@@ -45,53 +45,53 @@ const BillingView = lazy(loadBillingView);
 const TeamView = lazy(loadTeamView);
 const ProfileView = lazy(loadProfileView);
 const AdminPanel = lazy(() =>
-  import('./components/AdminPanel').then((m) => ({ default: m.AdminPanel }))
+  import('./AdminPanel').then((m) => ({ default: m.AdminPanel }))
 );
 const DepositModal = lazy(() =>
-  import('./components/DepositModal').then((m) => ({ default: m.DepositModal }))
+  import('./DepositModal').then((m) => ({ default: m.DepositModal }))
 );
 const WithdrawModal = lazy(() =>
-  import('./components/WithdrawModal').then((m) => ({ default: m.WithdrawModal }))
+  import('./WithdrawModal').then((m) => ({ default: m.WithdrawModal }))
 );
 const CheckInModal = lazy(() =>
-  import('./components/CheckInModal').then((m) => ({ default: m.CheckInModal }))
+  import('./CheckInModal').then((m) => ({ default: m.CheckInModal }))
 );
 const LuckyWheelModal = lazy(() =>
-  import('./components/LuckyWheelModal').then((m) => ({ default: m.LuckyWheelModal }))
+  import('./LuckyWheelModal').then((m) => ({ default: m.LuckyWheelModal }))
 );
 const RedemptionCodeModal = lazy(() =>
-  import('./components/RedemptionCodeModal').then((m) => ({ default: m.RedemptionCodeModal }))
+  import('./RedemptionCodeModal').then((m) => ({ default: m.RedemptionCodeModal }))
 );
 const WelcomeBonusModal = lazy(() =>
-  import('./components/WelcomeBonusModal').then((m) => ({ default: m.WelcomeBonusModal }))
+  import('./WelcomeBonusModal').then((m) => ({ default: m.WelcomeBonusModal }))
 );
 const NoticeAnnouncementModal = lazy(() =>
-  import('./components/NoticeAnnouncementModal').then((m) => ({
+  import('./NoticeAnnouncementModal').then((m) => ({
     default: m.NoticeAnnouncementModal,
   }))
 );
 const SupportModal = lazy(() =>
-  import('./components/SupportModal').then((m) => ({ default: m.SupportModal }))
+  import('./SupportModal').then((m) => ({ default: m.SupportModal }))
 );
 const LiveChatModal = lazy(() =>
-  import('./components/LiveChatModal').then((m) => ({ default: m.LiveChatModal }))
+  import('./LiveChatModal').then((m) => ({ default: m.LiveChatModal }))
 );
 const AboutModal = lazy(() =>
-  import('./components/AboutModal').then((m) => ({ default: m.AboutModal }))
+  import('./AboutModal').then((m) => ({ default: m.AboutModal }))
 );
 const FaqModal = lazy(() =>
-  import('./components/FaqModal').then((m) => ({ default: m.FaqModal }))
+  import('./FaqModal').then((m) => ({ default: m.FaqModal }))
 );
 const DownloadAppModal = lazy(() =>
-  import('./components/DownloadAppModal').then((m) => ({ default: m.DownloadAppModal }))
+  import('./DownloadAppModal').then((m) => ({ default: m.DownloadAppModal }))
 );
-import './utils/usePWAInstall';
+import './usePWAInstall';
 import {
   getSavedAccounts,
   updateSavedAccountSnapshot,
   purgeSavedAccountsOlderThan,
   normalizeRwandaPhone,
-} from './utils/savedAccounts';
+} from './savedAccounts';
 import { AlertCircle, CheckCircle2 } from 'lucide-react';
 
 function isJsonResponse(res: Response): boolean {
