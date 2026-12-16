@@ -26,7 +26,7 @@ import {
   walmartVip10Flagship,
   walmartRedemptionCard,
   walmartEmptyUnitsHero,
-} from '../images';
+} from './images';
 import { MemberTopBar } from './MemberTopBar';
 import { TabType } from './Navigation';
 

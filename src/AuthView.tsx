@@ -16,7 +16,7 @@ import {
   WithdrawRequest,
   TeamMemberSummary,
 } from '../types';
-import { walmartAuthBackdrop, walmartRegisterSlides } from '../images';
+import { walmartAuthBackdrop, walmartRegisterSlides } from './images';
 import { ADMIN_USER } from '../walmartDefaults';
 import {
   SavedAccountRecord,

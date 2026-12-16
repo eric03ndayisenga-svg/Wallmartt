@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Send, X } from 'lucide-react';
 import { Language, AdminSettings, UserAccount } from '../types';
-import { walmartSupportDesk } from '../images';
+import { walmartSupportDesk } from './images';
 
 interface NoticeAnnouncementModalProps {
   isOpen: boolean;

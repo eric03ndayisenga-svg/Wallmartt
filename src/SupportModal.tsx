@@ -1,7 +1,7 @@
 import React from 'react';
 import { ChevronLeft, ChevronRight, Send, MessageSquare, Headphones } from 'lucide-react';
 import { AdminSettings, Language } from '../types';
-import { walmartSupportDesk } from '../images';
+import { walmartSupportDesk } from './images';
 
 interface SupportModalProps {
   isOpen: boolean;

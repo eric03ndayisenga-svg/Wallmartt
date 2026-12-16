@@ -21,7 +21,7 @@ import {
 } from '../types';
 import { MemberTopBar } from './MemberTopBar';
 import { TabType } from './Navigation';
-import { walmartWalletCommerceHub, walmartRedemptionCard } from '../images';
+import { walmartWalletCommerceHub, walmartRedemptionCard } from './images';
 import { buildInviteUrl } from '../inviteLink';
 
 interface BillingViewProps {

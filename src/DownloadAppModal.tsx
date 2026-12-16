@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Download, CheckCircle2, Smartphone, X } from 'lucide-react';
 import { usePWAInstall } from '../usePWAInstall';
-import { walmartDownloadAppHero } from '../images';
+import { walmartDownloadAppHero } from './images';
 
 interface DownloadAppModalProps {
   isOpen: boolean;

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { X, Sparkles, RotateCw, ShoppingCart, Users, Gift } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { Language, UserAccount } from '../types';
-import { walmartLuckyWheelHero } from '../images';
+import { walmartLuckyWheelHero } from './images';
 
 interface LuckyWheelModalProps {
   isOpen: boolean;

@@ -42,7 +42,7 @@ import {
   walmartMineLounge,
   walmartWelcomeArrival,
   walmartRedemptionCard,
-} from '../images';
+} from './images';
 
 interface ProfileViewProps {
   user: UserAccount;

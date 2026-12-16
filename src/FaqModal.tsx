@@ -11,7 +11,7 @@ import {
   Headphones,
 } from 'lucide-react';
 import { Language, AdminSettings, VIPProduct } from '../types';
-import { walmartBrandLogo, walmartFaqGuideHero } from '../images';
+import { walmartBrandLogo, walmartFaqGuideHero } from './images';
 
 interface FaqModalProps {
   isOpen: boolean;

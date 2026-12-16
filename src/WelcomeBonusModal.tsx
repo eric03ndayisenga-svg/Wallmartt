@@ -2,7 +2,7 @@ import React from 'react';
 import { Gift, Sparkles, CheckCircle } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { Language } from '../types';
-import { walmartWelcomeArrival } from '../images';
+import { walmartWelcomeArrival } from './images';
 
 interface WelcomeBonusModalProps {
   isOpen: boolean;

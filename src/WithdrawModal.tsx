@@ -10,7 +10,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { UserAccount, AdminSettings, WithdrawRequest, Language } from '../types';
-import { walmartWithdrawVault } from '../images';
+import { walmartWithdrawVault } from './images';
 
 interface WithdrawModalProps {
   isOpen: boolean;

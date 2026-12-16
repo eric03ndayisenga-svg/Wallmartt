@@ -8,7 +8,7 @@ import {
   Headphones,
 } from 'lucide-react';
 import { Language, AdminSettings } from '../types';
-import { walmartBrandLogo, walmartSupportDesk } from '../images';
+import { walmartBrandLogo, walmartSupportDesk } from './images';
 
 export interface ChatMessage {
   id: string;
